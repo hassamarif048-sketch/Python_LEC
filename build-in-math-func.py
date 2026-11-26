@@ -1,0 +1,12 @@
+x = 3.14
+y = -5
+z = 4
+
+# result = round(x)
+# result = abs(y)
+# result = pow(4 ,4)
+result = max(x,y,z)
+result = min(x,y,z)
+
+print(result)
+ 
